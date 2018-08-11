@@ -1,5 +1,3 @@
-# Uploading MixPlay Project
-
 ![CDK Uploading Project](https://github.com/SaviorXTanren/MixPlayCreator/blob/master/Wiki/Images/NewProject/CDKUploadingProject.PNG)
 
 Once you have set up your project, click the Save button in the MixPlay Creator to save all of your changes. This next step is very important, so it has to be emphasized.
