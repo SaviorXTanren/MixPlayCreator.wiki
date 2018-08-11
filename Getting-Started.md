@@ -39,7 +39,3 @@ Enter a name for your project in the first text box or keep the name that is alr
 ![CDK Creating Project](https://github.com/SaviorXTanren/MixPlayCreator/blob/master/Wiki/Images/NewProject/CDKCreatingProject.PNG)
 
 A large pop-up will appear and begin showing lots of detailed information as it begins to build your project. This part can take up to a few minutes depending on your internet speed. Once it is done, a smaller pop-up will appear that you can close out.
-
-# Loading Mixer CDK Project in MixPlay Creator
-
-Once you have created your project in the Mixer CDK, it's time to load it in the MixPlay Creator.
