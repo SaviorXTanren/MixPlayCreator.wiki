@@ -1,6 +1,6 @@
 # Getting Started
 
-To get started building a MixPlay project with the MixPlay Creator, you need to follow few steps to get everything you need installed on your PC. This guide will be broken up into two areas; [Installing Programs](https://github.com/SaviorXTanren/MixPlayCreator/wiki/Getting-Started#installing-programs) will cover installing the necessary programs to get started and [Creating A New Project](https://github.com/SaviorXTanren/MixPlayCreator/wiki/Getting-Started#creating-a-new-project) title will cover creating a new MixPlay project. If you have already performed all of the steps in [Installing Programs](https://github.com/SaviorXTanren/MixPlayCreator/wiki/Getting-Started#installing-programs), you can skip straight to [Creating A New Project](https://github.com/SaviorXTanren/MixPlayCreator/wiki/Getting-Started#creating-a-new-project)
+To get started building a MixPlay project with the MixPlay Creator, you need to follow few steps to get everything you need installed on your PC. This guide will be broken up into two areas; [Installing Programs](https://github.com/SaviorXTanren/MixPlayCreator/wiki/Getting-Started#installing-programs) will cover installing the necessary programs to get started and [Creating a New Project](https://github.com/SaviorXTanren/MixPlayCreator/wiki/Getting-Started#creating-a-new-project) title will cover creating a new MixPlay project. If you have already performed all of the steps in [Installing Programs](https://github.com/SaviorXTanren/MixPlayCreator/wiki/Getting-Started#installing-programs), you can skip straight to [Creating a New Project](https://github.com/SaviorXTanren/MixPlayCreator/wiki/Getting-Started#creating-a-new-project)
 
 # Installing Programs
 
@@ -20,4 +20,26 @@ The second program you will need to install is the Mixer Control Development Kit
 
 https://github.com/mixer/cdk/releases/latest
 
-# Creating A New Project
+# Creating a New Project
+
+## Creating Project in Mixer CDK
+
+![CDK New Project](https://github.com/SaviorXTanren/MixPlayCreator/blob/master/Wiki/Images/NewProject/CDKNewProject.PNG)
+
+To start a new project, you must first launch the Mixer CDK and create a new project in there. once you have launched the CDK, select the New Project option. Click "Create a Project" on the first pop-up that appears and then select a folder where you would like to save your project to.
+
+![CDK HTML Starter Template](https://github.com/SaviorXTanren/MixPlayCreator/blob/master/Wiki/Images/NewProject/CDKHTMLStarterTemplate.PNG)
+
+After you select your folder, make sure the "Plain HTML" option is selected on the left, then hit the "Select" button.
+
+![CDK Project Details](https://github.com/SaviorXTanren/MixPlayCreator/blob/master/Wiki/Images/NewProject/CDKProjectDetails.PNG)
+
+Enter a name for your project in the first text box or keep the name that is already in there. Ensure that if you enter a custom name, it is as unique as possible as there's a possibility it may fail to upload. Once you have selected a name, hit the "Create My Project" button.
+
+![CDK Creating Project](https://github.com/SaviorXTanren/MixPlayCreator/blob/master/Wiki/Images/NewProject/CDKCreatingProject.PNG)
+
+A large pop-up will appear and begin showing lots of detailed information as it begins to build your project. This part can take up to a few minutes depending on your internet speed. Once it is done, a smaller pop-up will appear that you can close out.
+
+# Loading Mixer CDK Project in MixPlay Creator
+
+Once you have created your project in the Mixer CDK, it's time to load it in the MixPlay Creator.
