@@ -39,3 +39,21 @@ Enter a name for your project in the first text box or keep the name that is alr
 ![CDK Creating Project](https://github.com/SaviorXTanren/MixPlayCreator/blob/master/Wiki/Images/NewProject/CDKCreatingProject.PNG)
 
 A large pop-up will appear and begin showing lots of detailed information as it begins to build your project. This part can take up to a few minutes depending on your internet speed. Once it is done, a smaller pop-up will appear that you can close out.
+
+![CDK Login](https://github.com/SaviorXTanren/MixPlayCreator/blob/master/Wiki/Images/NewProject/CDKLogin.PNG)
+
+On the main project page, the first thing you will need to do is log in to your Mixer account. Click on the upper-right corner where it says "Not Logged In" and shows the default blue Mixer User icon. When the pop-up above appears, click on the link and log in with your Mixer account.
+
+![CDK Link Project](https://github.com/SaviorXTanren/MixPlayCreator/blob/master/Wiki/Images/NewProject/CDKLinkProject.PNG)
+
+The final step will be to link this new project with a MixPlay project. You will need to go to https://mixer.com/lab/interactive and create a new MixPlay project for us to link this CDK project to. Once that is done, go into the CDK, click on "Control Schema" on the menu bar, and then select "Upload to Linked Interactive Game". On the pop-up, select the "Link" button next to MixPlay project you created.
+
+# Loading CDK Project in MixPlay Creator
+
+You're not all set to start using your project in the MixPlay Creator! Launch the MixPlay Creator, select the "New Project" button, and then select the folder where you created your CDK project.
+
+# Uploading MixPlay Project
+
+![CDK Uploading Project](https://github.com/SaviorXTanren/MixPlayCreator/blob/master/Wiki/Images/NewProject/CDKUploadingProject.PNG)
+
+Once you have set up your project, click the Save button in the MixPlay Creator. Open the Mixer Control Development Kit program and open your CDK project. Once the project has loaded, click on "Run", and then select "On my Channel Page". On the pop-up that appears, click on "Upload", and then wait for the process to finish. Now you can load up your Mixer bot of choice and configure the MixPlay project like any other Interactive game!
