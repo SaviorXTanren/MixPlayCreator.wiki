@@ -18,6 +18,8 @@ MixPlay projects created through the MixPlay Creator come with the ability to in
 
 # Using Metadata Properties In Mixer Bots
 
+Below is a list of Mixer bots that support using metadata properties for MixPlay projects. If you discover another bot that can do this but is not listed below, please let us know so we can add instructions on how it can be done.
+
 ## Mix It Up
 
 ![Mix It Up Using Metadata Properties](https://github.com/SaviorXTanren/MixPlayCreator/blob/master/Wiki/Images/MetadataProperties/MetadataPropertiesMixItUp.PNG)
