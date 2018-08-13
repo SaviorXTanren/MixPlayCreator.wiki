@@ -1,4 +1,4 @@
-MixPlay projects created through the MixPlay Creator come with the ability to interact with the various items you have added to your project.
+MixPlay projects created through the MixPlay Creator come with the ability to interact with the various items you have added to your project. Below is a list of all the current metadata properties you can use for your MixPlay project, as well as the current known Mixer bots that have the ability to use metadata properties.
 
 # Metadata Properties
 
