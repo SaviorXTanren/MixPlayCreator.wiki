@@ -12,9 +12,9 @@ MixPlay projects created through the MixPlay Creator come with the ability to in
 
 * **source** = This property will set the image path used for the specified image item.
 
-* **playsound** = This property will play a sound file that has been included with your MixPlay project. Simply put the name of the sound file EXACTLY as it is spelled, case-sensitive, & with the file extension. (EX: "My happy song.mp3")
+* **playsound** = This property will play a sound file that has been included with your MixPlay project. Simply put the filename of the sound EXACTLY as it is spelled, case-sensitive, & with the file extension. (EX: "My happy song.mp3")
 
-* **playvideo** = This property will play a video file that has been included with your MixPlay project. Simply put the name of the video file EXACTLY as it is spelled, case-sensitive, & with the file extension. (EX: "Cool clip.mp4")
+* **playvideo** = This property will play a video file that has been included with your MixPlay project. Simply put the filename of the video EXACTLY as it is spelled, case-sensitive, & with the file extension. (EX: "Cool clip.mp4")
 
 # Using Metadata Properties In Mixer Bots
 
